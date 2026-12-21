@@ -58,6 +58,6 @@
   },
   "resolutions": {
     "protocol-buffers-schema": "3.6.1",
-    "eslint/file-entry-cache": "8.0.0"
+    "file-entry-cache": "8.0.0"
   }
 }
