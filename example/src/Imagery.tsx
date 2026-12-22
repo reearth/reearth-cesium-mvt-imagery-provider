@@ -100,6 +100,7 @@ export const Imagery: FC = () => {
       },
     });
 
+    if (!viewer) return;
     const layers = viewer.scene.imageryLayers;
     const currentLayer = layers.addImageryProvider(imageryProvider);
 
