@@ -58,6 +58,7 @@
   },
   "resolutions": {
     "protocol-buffers-schema": "3.6.1",
-    "file-entry-cache": "8.0.0"
+    "file-entry-cache": "8.0.0",
+    "**/@vue/language-core/minimatch": "^11.0.13"
   }
 }
